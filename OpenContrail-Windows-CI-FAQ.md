@@ -1,5 +1,3 @@
-**TODO: WIP**
-
 **I saw a comment from "Windows CI" user. What is it?**
 
 Next major release of OpenContrail (version 5.0) will contain initial support for Docker on Windows-based compute nodes (Docker on Windows Server 2016 to be specific)
