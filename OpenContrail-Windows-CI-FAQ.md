@@ -42,6 +42,9 @@ For any other branch, all the votes below have to be present:
 
 If it is indeed the case, and the change is still not merged, ask for help on the #ci channel on Slack.
 
+**How to trigger a new Windows CI run?**
+Post `recheck windows` comment. 
+
 **I have a question that is not answered here. What should I do?**
 
 Describe your problem on the `#ci-windows` channel on Slack and someone from the Windows CI team will reach you for troubleshooting.
