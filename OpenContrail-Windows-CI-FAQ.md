@@ -25,7 +25,7 @@ You can check it on the change details page.
 
 Windows CI is currently non-voting. It means that if it fails, it won't block your pull request.
 
-Contrail-Windows team would appreciate if you described your issue on `#ci-windows` on Slack.
+However, Contrail-Windows team would appreciate if you described your issue on `#ci-windows` on Slack.
 
 **How to trigger a new Windows CI run?**
 
