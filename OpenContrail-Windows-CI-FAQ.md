@@ -21,26 +21,11 @@ Changes for the master branch require Verified +1 vote from "Zuul v3 CI" and "Wi
 The green "+1" appears after the first vote, so the other one can be still missing.
 You can check it on the change details page.
 
-**My review has all the required labels, but it is still not merged.**
+**Windows CI reports a failure. What to do?**
 
-Make sure again, that the change fulfills all the requirements.
+Windows CI is currently non-voting. It means that if it fails, it won't block your pull request.
 
-Look for the voting status area on the review page:
-
-For master/mainline, all the votes below have to be present:
-
-- Approved+1
-- at least one Code Review +2 (and no Code Review -2)
-- Verified +1 from “Zuul v3 CI”
-- Verified +1 from “Contrail Windows CI”
-
-For any other branch, all the votes below have to be present:
-
-- Approved+1
-- at least one Code Review +2 (and no Code Review -2)
-- Verified +1 from “Zuul”
-
-If it is indeed the case, and the change is still not merged, ask for help on the #ci channel on Slack.
+Contrail-Windows team would appreciate if you described your issue on `#ci-windows` on Slack.
 
 **How to trigger a new Windows CI run?**
 
