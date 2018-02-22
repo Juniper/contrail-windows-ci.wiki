@@ -48,6 +48,10 @@ If it is indeed the case, and the change is still not merged, ask for help on `#
 
 Post `recheck windows` comment. 
 
+**Where is the CI code?**
+
+Currently it's in https://github.com/codilime/contrail-windows-ci repository. It will be migrated to https://github.com/Juniper/contrail-windows-ci soon.
+
 **I have a question that is not answered here. What should I do?**
 
 Describe your problem on the `#ci-windows` channel on Slack and someone from the Windows CI team will reach you for troubleshooting.
