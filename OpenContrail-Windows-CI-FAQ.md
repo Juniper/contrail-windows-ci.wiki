@@ -7,7 +7,9 @@ Windows CI currently (as of 1/25/2018) supports building vRouter kernel module a
 For a change to be fully verified, it needs a +1 vote from already existing CI systems (Zuul CI and/or Zuul v3 CI) and from Windows CI.
 +1 vote from Windows CI currently means that proposed change does not break build of Contrail components on Windows.
 
-For more information regarding Contrail on Windows architecture, please refer to https://github.com/codilime/contrail-vrouter/wiki.
+For more information regarding Contrail on Windows architecture, please refer to 
+https://blueprints.launchpad.net/opencontrail/+spec/windows-containers
+and https://github.com/codilime/contrail-vrouter/wiki.
 
 **How do I check the result of a completed Windows CI job?**
 
