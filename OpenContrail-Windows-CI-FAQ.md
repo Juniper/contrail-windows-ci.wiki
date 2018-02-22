@@ -9,7 +9,7 @@ For a change to be fully verified, it needs a +1 vote from already existing CI s
 
 For more information regarding Contrail on Windows architecture, please refer to 
 https://blueprints.launchpad.net/opencontrail/+spec/windows-containers
-and https://github.com/codilime/contrail-vrouter/wiki.
+and https://github.com/Juniper/contrail-windows-docs
 
 **How do I check the result of a completed Windows CI job?**
 
